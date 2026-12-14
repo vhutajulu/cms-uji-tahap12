@@ -11,3 +11,4 @@ Tujuan pengujian:
 - Sinkronisasi dan deteksi konflik.
 
 Repositori ini terpisah dari website utama.
+UJI KONFLIK: Perubahan langsung dari GitHub (Perangkat B).
