@@ -1,0 +1,19 @@
+[
+  {
+    "id": "post-001",
+    "blockId": "block-1",
+    "title": "Konten 1",
+    "labels": [
+      "Umum"
+    ],
+    "slug": "uji-alamat-kedua",
+    "status": "published",
+    "format": "html",
+    "updatedAt": "2026-12-14T13:54:34.621Z",
+    "publishedHash": "980856e06145d475",
+    "oldSlugs": [
+      "blok-1-konten-1",
+      "uji-alamat-baru"
+    ]
+  }
+]
