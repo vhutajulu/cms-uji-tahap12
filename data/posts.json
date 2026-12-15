@@ -4,12 +4,14 @@
     "blockId": "block-1",
     "title": "Uji HTML",
     "labels": [],
-    "slug": "catatan-uji-html",
+    "slug": "catatan-uji-html-versi-2",
     "status": "published",
     "format": "html",
-    "updatedAt": "2026-12-15T01:57:04.854Z",
-    "publishedHash": "4c297ec4051c1115",
-    "oldSlugs": []
+    "updatedAt": "2026-12-15T02:08:29.586Z",
+    "publishedHash": "443cf51dcdc2ad3a",
+    "oldSlugs": [
+      "catatan-uji-html"
+    ]
   },
   {
     "id": "post-001",
